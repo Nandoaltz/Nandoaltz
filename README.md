@@ -2,8 +2,6 @@
 <img width="400" height="400" alt="Novo Projeto (3)" src="https://github.com/user-attachments/assets/19490f0c-2136-41a2-8528-fa3e67a68dd7" />
 </div>
 
-<h2 align="center">Um pouco sobre mim</h2>
-Gosto muito de tecnologia em geral. Faço alguns projetos e gosto de customizações. Sou desenvolvedor backend Java e faço uns projetinhos.
 <h5 align="center">📫 Contatos</h5>
 <p align="center">
 <a href="https://www.linkedin.com/in/fernando-da-rosa-5048b22a4/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
