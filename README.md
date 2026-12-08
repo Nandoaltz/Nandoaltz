@@ -13,5 +13,5 @@
 
 <div align="center">
   
-[![My Skills](https://skillicons.dev/icons?i=java,spring,py,django,flask,fastapi,opencv,mysql,postgresql,mongodb,docker,kubernetes,bash,nginx,git,github,gitlab,githubactions,rabbitmq,kafka,pytorch,langchain,neovim,linux&perline=6)](https://skill-icons-builder.vercel.app/)
+[![My Skills](https://skillicons.dev/icons?i=java,spring,py,django,flask,fastapi,opencv,mysql,postgresql,mongodb,docker,kubernetes,bash,nginx,git,github,gitlab,githubactions,rabbitmq,kafka,pytorch,neovim,linux&perline=6)](https://skill-icons-builder.vercel.app/)
 </div>
